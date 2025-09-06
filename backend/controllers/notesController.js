@@ -1,5 +1,5 @@
-const getAllNotes = (req, res) => {
-    res.status(200).send("Fetched all notes")
-};
+const getNotes = (req, res) => {
+    res.status(200).send('fetched all notes');
+}
 
-module.exports = { getAllNotes };
+module.exports = getNotes;
